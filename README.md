@@ -6,7 +6,7 @@
 
 I wanted a feeder that looked good in the backyard, was easy to fill, and could handle Michigan weather. The other requirement was that it had to hold enough seed to last a few days. Getting there took a few more tries than I expected.
 
-**Print files and print profiles:** [MakerWorld](https://makerworld.com/en/models/3885189-cedar-shake-gazebo-bird-feeder) (two Bambu Studio projects, 12 named plates each), or the same two 3MF files under [Releases](../../releases) here.
+**Print files and print profiles:** [MakerWorld](https://makerworld.com/en/models/3885189-cedar-shake-gazebo-bird-feeder) (two Bambu Studio projects, 12 named plates each), or the same two 3MF files under [Releases](../../releases) here. Free to download and print for personal use.
 
 ## Ten versions and a few hungry squirrels
 Over more than a year, I went through ten printed versions in my Michigan backyard. Wet seed sat in the bottom and set like concrete. Thin walls went brittle in the sun and cracked when I filled them. The top hook broke more than once, and squirrels tore up two feeders and chewed through the side of the tube.
